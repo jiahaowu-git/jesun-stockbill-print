@@ -1,0 +1,18 @@
+{
+  "restartable": "rs",
+  "verbose": true,
+  "watch": [
+    "./electron/**",
+    "./src/**",
+    "./public/**",
+    "index.html",
+    "vite.config.js",
+    "package.json"
+  ],
+  "ignore": [
+    "test/*.spec.ts"
+  ],
+  "delay": "1000",
+  "exec": "TS_NODE_PROJECT=tsconfig.server.json node --inspect -r ts-node/register ./app.ts",
+  "ext": "ts js json vue css scss"
+}
